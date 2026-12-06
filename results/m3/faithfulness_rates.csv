@@ -1,0 +1,4 @@
+field,unsupported_claim %,omission %,specificity lost % (of specific clauses),n
+all,42.0,60.0,55.55555555555556,50
+retention,36.0,52.0,42.857142857142854,25
+recipient,48.0,68.0,69.23076923076923,25
