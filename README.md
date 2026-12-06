@@ -1,10 +1,7 @@
 # Reading Between the Terms
 
-CSE 595 · Group 26 · Sneha Venkat, Cheryl Mattam, Jyotsana Singh
-
 This project studies two questions about privacy policies. **Q1** compares old and new passages to identify substantive changes, their type, and whether they make the policy more or less protective. **Q2** measures how specifically policies describe retention and recipients, then checks whether one-sentence summaries preserve those details.
 
-Read the [technical report](Technical_Report.pdf) for methods and results or the [project status](Project_Status.pdf) for a shorter overview.
 
 ## Where to find things
 
