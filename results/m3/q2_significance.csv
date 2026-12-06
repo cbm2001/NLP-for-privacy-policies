@@ -1,0 +1,10 @@
+A,B,field,delta,p
+roberta s42,embed,all,0.026,0.152
+roberta s42,embed,retention,-0.116,0.96
+roberta s42,embed,recipient,0.01,0.325
+roberta s42,tfidf,all,0.085,0.03
+roberta s42,tfidf,retention,0.01,0.439
+roberta s42,tfidf,recipient,0.045,0.045
+roberta s42,keyword,all,0.159,0.003
+roberta s42,keyword,retention,-0.132,0.915
+roberta s42,keyword,recipient,0.211,0.0

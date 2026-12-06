@@ -1,0 +1,116 @@
+policy_id,site_name,policy_url,sector,strat_sector,split,collection_date,last_updated_date
+20,The Atlantic,theatlantic.com/privacy-policy/,Arts,Arts,train,2015-07-02,2015-01-01
+21,IMDb,imdb.com/privacy,Arts,Arts,train,2015-07-02,2014-12-05
+26,New York Times,nytimes.com/privacy,Arts,Arts,train,2015-07-08,2015-06-10
+32,The Verge,voxmedia.com/privacy-policy,Home,Home,train,2015-07-02,2014-05-01
+33,NBC Universal,nbcuniversal.com/privacy/full-privacy-policy,Arts,Arts,train,2015-07-02,2015-01-14
+58,Esquire,esquire.com/about/privacy-policy,Arts,Arts,test,2015-07-08,2014-12-31
+59,Liquor,liquor.com/privacy-policy/,Home,Home,train,2015-07-02,
+70,Allrecipes,meredith.com/privacy.html,Home,Home,train,2015-07-02,2015-01-14
+82,DrinksMixer.com,sheknows.com/privacy-policy,Home,Home,train,2015-07-02,2015-01-14
+93,PBS,pbs.org/about/policies/privacy-policy/,Kids and Teens,Other,train,2015-07-08,2009-05-11
+98,New Orleans Online,neworleansonline.com/notmc/privacy.html,Regional,Regional,train,2015-07-02,2015-05-22
+105,Amazon,amazon.com/gp/help/customer/display.html/?nodeId=468496,Computers,Other,train,2015-07-02,2014-03-03
+133,Fortune,subscription.timeinc.com/storefront/privacy/fortune/generic_privacy_new.html,World,World,dev,2015-07-02,2014-01-02
+135,Instagram,instagram.com/about/legal/privacy/,Arts,Arts,train,2015-07-08,2013-01-19
+144,Vogue,condenast.com/privacy-policy#privacypolicy,World,World,train,2015-07-02,2014-01-02
+164,Adweek,adweek.com/privacy-policy,News,Other,dev,2015-07-02,2014-01-01
+175,Major League Baseball,mlb.mlb.com/mlb/help/mlb_help_about_privacy.jsp,Sports,Sports,train,2015-07-02,2014-06-30
+186,ABC News,disneyprivacycenter.com/privacy-policy-translations/english/,Regional,Regional,dev,2015-07-02,2015-06-19
+200,Washington Post,washingtonpost.com/privacy-policy/2011/11/18/gIQASIiaiN_story.html,Arts,Arts,dev,2015-07-02,2015-01-01
+202,Food Allergy,foodallergy.org/privacy-policy,Health,Health,train,2015-07-02,
+207,Dictionary.com,dictionary.reference.com/privacy,Games,Games,train,2015-07-02,2014-01-07
+228,Gawker,legal.kinja.com/privacy-policy-90190742,Arts,Arts,dev,2015-07-02,2015-02-11
+303,Reddit,reddit.com/help/privacypolicy,Games,Games,test,2015-07-02,2015-04-14
+320,Essence,subscription.timeinc.com/storefront/privacy/essence/generic_privacy_new.html,World,World,train,2015-07-02,2014-01-02
+325,Orange County Register,ocregister.com/privacy/,Regional,Regional,train,2015-07-02,2009-03-01
+331,TGI Fridays,tgifridays.com/privacy,Business,Business,train,2015-07-02,
+348,Walmart,corporate.walmart.com/privacy-security/walmart-privacy-policy,Business,Business,dev,2015-07-08,2015-03-01
+359,Minnesota Vikings,vikings.com/footer/privacy-policy.html,World,World,test,2015-07-08,2013-10-17
+394,NewsBusters,newsbusters.org/privacy-policy,Arts,Arts,train,2015-07-02,2013-01-01
+414,Washingtonian,washingtonian.com/privacy-policy/,Regional,Regional,test,2015-07-08,2009-02-06
+453,Barnes and Noble,barnesandnoble.com/h/help/privacy-policy-complete,Arts,Arts,train,2015-07-02,2015-04-01
+456,Board Game Geek,boardgamegeek.com/privacy,Games,Games,train,2015-07-02,
+481,The Fredrick News-Post,fredericknewspost.com/site/privacy.html,News,Other,train,2015-07-02,2012-05-03
+503,Buffalo Wild Wings,buffalowildwings.com/en/privacy-policy-terms/,Business,Business,train,2015-07-02,2012-07-23
+517,Kaledia Health,kaleidahealth.org/general-information/privacy.asp,Health,Health,train,2015-07-02,
+523,USA.gov,usa.gov/policies,Home,Home,train,2015-07-02,
+531,National Archives,archives.gov/global-pages/privacy.html,Regional,Regional,train,2015-07-08,
+541,The Institute for Study Abroad,ifsa-butler.org/about-us/about-ifsa-butler/terms-of-use.html,Reference,Other,dev,2015-07-02,
+559,Library of Congress,loc.gov/legal/#privacy_policy,Regional,Regional,dev,2015-07-08,2014-08-11
+571,Abita,abita.com/sign_up/privacy_policy,Regional,Regional,train,2015-07-02,2009-07-01
+581,Coffee Review,coffeereview.com/privacy/,Health,Health,dev,2015-07-02,
+584,Community Coffee,communitycoffee.com/termsofuse,Regional,Regional,train,2015-07-08,
+586,Caribou Coffee,cariboucoffee.com/footer-folder/privacy,Business,Business,test,2015-07-08,2003-06-03
+591,Google Sites,google.com/intl/en/policies/privacy/,Regional,Regional,train,2015-07-08,2015-06-30
+627,Dairy Queen,dairyqueen.com/us-en/Privacy-Statement/,Regional,Regional,test,2015-07-08,2014-06-04
+635,Playstation,playstation.com/en-us/legal/privacy-policy/,World,World,train,2015-07-02,2011-04-01
+640,GameStop,gamestop.com/gs/help/PrivacyPolicy.aspx,Shopping,Other,train,2015-07-08,2014-12-31
+641,GameRankings,legalterms.cbsinteractive.com/privacy,Games,Games,dev,2015-07-02,2015-05-28
+642,The Free Dictionary,thefreedictionary.com/privacy-policy.htm,Reference,Other,test,2015-07-02,2004-12-01
+652,Penguin Random House,randomhouse.com/about/privacy.html,Business,Business,dev,2015-07-02,2015-02-09
+676,RestaurantNews.com,restaurantnews.com/privacy-policy/,Business,Business,train,2015-07-02,2010-07-31
+686,Military.com,military.com/about-us/privacy-policy,Regional,Regional,train,2015-07-02,2011-06-10
+701,Tanger Outlets,tangeroutlet.com/privacy,Regional,Regional,test,2015-07-02,
+723,Dog Breed Info,dogbreedinfo.com/privacypolicy.htm,Recreation,Other,train,2015-07-02,
+744,Minecraft,minecraft.gamepedia.com/Minecraft_Wiki:Privacy_policy,Games,Games,train,2015-07-02,2012-10-02
+745,Eat Chicken,eatchicken.com/privacy-policy.aspx,Kids and Teens,Other,dev,2015-07-02,
+746,Kraft Recipes,kraftrecipes.com/about/privacynotice.aspx,Home,Home,test,2015-07-02,2015-05-07
+760,National Zoo,si.edu/privacy,Kids and Teens,Other,train,2015-07-02,2014-06-18
+777,JLab Education,education.jlab.org/jhtmllib/JLabSecurityBanner.html,Science,Science,train,2015-07-08,
+807,Lodge,lodgemfg.com/page.asp?p_key=0A23CFF9980440FC8D283BC55A36328C,Shopping,Other,train,2015-07-08,2014-10-01
+817,Iron Horse Vineyards,ironhorsevineyards.com/Online-Policies/Privacy-Policy,Recreation,Other,train,2015-07-02,
+856,Science,sciencemag.org/site/help/about/privacy.xhtml,Science,Science,train,2015-07-08,
+862,Disinfo,disinfo.com/privacy/,Society,Other,train,2015-07-02,2009-10-14
+883,TED,ted.com/about/our-organization/our-policies-terms/privacy-policy,Regional,Regional,train,2015-07-08,
+884,Natural News,naturalnews.com/PrivacyPolicy.html,Health,Health,train,2015-07-02,
+891,Everyday Health,everydayhealth.com/privacyterms/#everyday_health_privacy_policy,Health,Health,train,2015-07-02,2014-10-24
+898,UpToDate,uptodate.com/home/privacy-policy,Health,Health,train,2015-07-02,2007-10-27
+907,Earth Kam,earthkam.ucsd.edu/privacy,Unknown,Other,train,2015-07-08,
+919,University of Houston,uh.edu/policies/privacy/,Science,Science,train,2015-07-02,
+928,St. Louis Federal Reserve,research.stlouisfed.org/privacy.html,Science,Science,dev,2015-07-02,
+940,Internet Brands,internetbrands.com/privacy/privacy-main.html,Regional,Regional,train,2015-07-02,2014-10-03
+962,Lynda,lynda.com/aboutus/otl-privacy.aspx,Computers,Other,train,2015-07-02,2014-03-05
+988,Solar Views,solarviews.com/eng/privacy.htm,Kids and Teens,Other,train,2015-07-02,
+995,Mohegan Sun,mohegansun.com/about-mohegan-sun/privacy-policy.html,Games,Games,train,2015-07-02,
+1017,Sci-News,sci-news.com/privacy-policy.html,Science,Science,train,2015-07-08,
+1028,Red Orbit,redorbit.com/privacy_statement/,Science,Science,test,2015-07-08,
+1034,Autoblog,privacy.aol.com/privacy-policy/,Home,Home,dev,2015-07-02,2015-06-23
+1050,Honda,honda.com/site/site_privacy.aspx,Regional,Regional,train,2015-07-02,2014-12-23
+1070,WNEP,privacy.tribune.com,Arts,Arts,test,2015-07-02,2013-08-19
+1083,High Gear Media,highgearmedia.com/privacypolicy,Kids and Teens,Other,train,2015-07-02,2014-08-15
+1089,Detroit Free Press,static.freep.com/privacy/,Regional,Regional,train,2015-07-02,2013-01-03
+1099,Enthusiast Network,enthusiastnetwork.com/privacy/,Recreation,Other,train,2015-07-02,2014-05-24
+1106,Allstate,allstate.com/about/privacy-statement-aic.aspx,Regional,Regional,train,2015-07-08,2015-05-29
+1164,American City Business Journals,acbj.com/privacy/#VI,Recreation,Other,test,2015-07-08,2013-12-23
+1205,OpenSecrets.org,opensecrets.org/about/policy.php,Regional,Regional,dev,2015-07-08,2014-07-10
+1206,Dallas County Community College District,dcccd.edu/Pages/PrivacySecurity.aspx,Reference,Other,train,2015-07-02,
+1221,The GW Medical Faculty Associates,gwdocs.com/privacy,Health,Health,test,2015-07-02,
+1224,Austin Community College,austincc.edu/web-privacy-statement,Regional,Regional,train,2015-07-02,
+1252,Cincy Museum,cincymuseum.org/privacy,Reference,Other,dev,2015-07-08,2011-09-29
+1259,The Motley Fool,fool.com/legal/privacy-statement.aspx,Home,Home,test,2015-07-02,2014-12-01
+1261,Zacks,zacks.com/privacy.php,Business,Business,train,2015-07-02,2014-05-01
+1264,Citizen,citizen.org/Page.aspx?pid=187,Society,Other,train,2015-07-02,2015-05-21
+1300,Chicago Marathon,bankofamerica.com/privacy/online-privacy-notice.go,World,World,train,2015-07-08,2014-07-24
+1306,Chase Payment Tech,chasepaymentech.com/privacypolicy,Business,Business,train,2015-07-02,2015-01-01
+1360,The Hill,thehill.com/privacy-policy,Regional,Regional,train,2015-07-02,
+1361,Yahoo News,policies.yahoo.com/us/en/yahoo/privacy/index.htm,Regional,Regional,train,2015-07-08,2014-09-25
+1419,Miami New Times,miaminewtimes.com/about/privacy-policy,Regional,Regional,train,2015-07-08,2012-02-15
+1468,Rockstar Games,rockstargames.com/privacy,Games,Games,train,2015-07-02,2013-10-01
+1470,Steam,store.steampowered.com/privacy_agreement/,Games,Games,train,2015-07-02,2015-03-24
+1498,Ticketmaster,ticketmaster.com/h/privacy.html,Shopping,Other,test,2015-07-08,2013-10-08
+1510,JibJab,jibjab.com/about/privacy,Computers,Other,train,2015-07-02,2015-03-01
+1539,Geocaching,geocaching.com/about/privacypolicy.aspx,Recreation,Other,test,2015-07-02,2015-03-25
+1545,Taylor Swift,taylorswift.com/taylor-privacy-policy/,Arts,Arts,train,2015-07-02,2014-04-28
+1582,MSN,microsoft.com/privacystatement/en-us/BingandMSN/default.aspx,World,World,train,2015-07-02,2015-03-01
+1610,Pittsburgh Post-Gazette,post-gazette.com/privacypolicy/,Arts,Arts,train,2015-07-02,2013-09-01
+1618,The Salt Lake Tribune,sltrib.com/info/privacy/,Sports,Sports,train,2015-07-08,
+1636,Sidearm Sports,sidearmsports.com/privacypolicy/,Sports,Sports,train,2015-07-08,2014-12-09
+1637,The Daily Illini,dailyillini.com/page/privacy,News,Other,train,2015-07-02,2014-05-12
+1666,WSMV Channel,wsmv.com/story/18990/this-web-sites-privacy-policy,Arts,Arts,train,2015-07-08,2013-12-23
+1673,Tulsa World,tulsaworld.com/site/privacy.html,Sports,Sports,train,2015-07-08,
+1683,Los Angeles Daily News,dailynews.com/privacy,News,Other,train,2015-07-02,
+1694,Lids,lids.com/HelpDesk/Security/PrivacyPolicy,Regional,Regional,test,2015-07-02,2014-08-26
+1703,Sports-Reference.com,sports-reference.com/privacy.shtml,Sports,Sports,dev,2015-07-08,2015-01-27
+1708,Yardbarker,foxsports.com/privacy-policy,Sports,Sports,train,2015-07-08,2015-06-11
+1713,Latin Post,latinpost.com/privacypolicy,Sports,Sports,test,2015-07-08,2013-03-25

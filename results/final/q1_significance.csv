@@ -1,0 +1,64 @@
+A,B,test,task,delta,p
+RoBERTa (v3 data),Keyword rules,synth,substantive,0.20010485149236834,0.0
+RoBERTa (v3 data),Keyword rules,synth,change_type,0.2915787198487828,0.0
+RoBERTa (v3 data),Keyword rules,synth,direction,0.2087773071357215,0.0
+RoBERTa (v3 data),Keyword rules,real,substantive,-0.0807541460268375,0.968
+RoBERTa (v3 data),Keyword rules,real,change_type,0.14990871267108152,0.011
+RoBERTa (v3 data),Keyword rules,real,direction,-0.0456879689178038,0.785
+RoBERTa (v3 data),TF-IDF + LR (v3 data),synth,substantive,0.05406535947712421,0.001
+RoBERTa (v3 data),TF-IDF + LR (v3 data),synth,change_type,0.07622053556318631,0.0
+RoBERTa (v3 data),TF-IDF + LR (v3 data),synth,direction,0.0792096070174706,0.005
+RoBERTa (v3 data),TF-IDF + LR (v3 data),real,substantive,0.05310489421087261,0.13
+RoBERTa (v3 data),TF-IDF + LR (v3 data),real,change_type,0.13455464839071818,0.005
+RoBERTa (v3 data),TF-IDF + LR (v3 data),real,direction,-0.013064663010588451,0.614
+RoBERTa (v3 data),RoBERTa (v2 data),synth,substantive,0.021677646025472175,0.053
+RoBERTa (v3 data),RoBERTa (v2 data),synth,change_type,0.004903420744002518,0.166
+RoBERTa (v3 data),RoBERTa (v2 data),synth,direction,0.010258466146956913,0.261
+RoBERTa (v3 data),RoBERTa (v2 data),real,substantive,0.0678116242511656,0.034
+RoBERTa (v3 data),RoBERTa (v2 data),real,change_type,0.06789407093614364,0.009
+RoBERTa (v3 data),RoBERTa (v2 data),real,direction,0.03678758896555728,0.168
+RoBERTa (v3 + silver),RoBERTa (v3 data),synth,substantive,-0.021677646025472175,1.0
+RoBERTa (v3 + silver),RoBERTa (v3 data),synth,change_type,-0.0035533234508614564,0.672
+RoBERTa (v3 + silver),RoBERTa (v3 data),synth,direction,-0.04349111780066117,0.988
+RoBERTa (v3 + silver),RoBERTa (v3 data),real,substantive,-0.05792953546209367,0.901
+RoBERTa (v3 + silver),RoBERTa (v3 data),real,change_type,-0.1641077357432933,1.0
+RoBERTa (v3 + silver),RoBERTa (v3 data),real,direction,-0.03015999209812459,0.745
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 data),synth,substantive,-0.02949202778224147,1.0
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 data),synth,change_type,-0.007476167782718535,0.784
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 data),synth,direction,-0.014915804637764318,0.822
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 data),real,substantive,-0.08257652389577397,0.961
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 data),real,change_type,-0.125900187983209,0.998
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 data),real,direction,-0.01227358523571398,0.614
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 + silver),synth,substantive,-0.007814381756769295,1.0
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 + silver),synth,change_type,-0.003922844331857078,1.0
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 + silver),synth,direction,0.028575313162896854,0.034
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 + silver),real,substantive,-0.024646988433680295,0.734
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 + silver),real,change_type,0.03820754776008428,0.122
+RoBERTa (v3 + Qwen silver),RoBERTa (v3 + silver),real,direction,0.01788640686241061,0.355
+TF-IDF + LR (v3 data),TF-IDF + LR (v1 data),synth,substantive,-0.016650090964220765,0.823
+TF-IDF + LR (v3 data),TF-IDF + LR (v1 data),synth,change_type,-0.012510069675798041,0.776
+TF-IDF + LR (v3 data),TF-IDF + LR (v1 data),synth,direction,-0.02950024489869063,0.89
+TF-IDF + LR (v3 data),TF-IDF + LR (v1 data),real,substantive,0.08553781900698654,0.026
+TF-IDF + LR (v3 data),TF-IDF + LR (v1 data),real,change_type,-0.012866389119322252,0.705
+TF-IDF + LR (v3 data),TF-IDF + LR (v1 data),real,direction,0.04859931727997696,0.117
+Keyword rules,TF-IDF + LR (v3 data),synth,substantive,-0.14603949201524413,1.0
+Keyword rules,TF-IDF + LR (v3 data),synth,change_type,-0.2153581842855965,0.999
+Keyword rules,TF-IDF + LR (v3 data),synth,direction,-0.12956770011825092,0.997
+Keyword rules,TF-IDF + LR (v3 data),real,substantive,0.13385904023771011,0.0
+Keyword rules,TF-IDF + LR (v3 data),real,change_type,-0.015354064280363344,0.58
+Keyword rules,TF-IDF + LR (v3 data),real,direction,0.03262330590721535,0.274
+Qwen2.5-7B (few_shot),Keyword rules,synth,substantive,0.1484587360014984,0.0
+Qwen2.5-7B (few_shot),Keyword rules,synth,change_type,0.2733247013906166,0.0
+Qwen2.5-7B (few_shot),Keyword rules,synth,direction,0.1304685554540903,0.003
+Qwen2.5-7B (few_shot),Keyword rules,real,substantive,-0.12179949161751524,0.993
+Qwen2.5-7B (few_shot),Keyword rules,real,change_type,0.1789193735959324,0.001
+Qwen2.5-7B (few_shot),Keyword rules,real,direction,0.03112185285031349,0.238
+RoBERTa (v3 data),Qwen2.5-7B (few_shot),synth,substantive,0.05164611549086995,0.0
+RoBERTa (v3 data),Qwen2.5-7B (few_shot),synth,change_type,0.01825401845816621,0.196
+RoBERTa (v3 data),Qwen2.5-7B (few_shot),synth,direction,0.0783087516816312,0.008
+RoBERTa (v3 data),Qwen2.5-7B (few_shot),real,substantive,0.04104534559067774,0.234
+RoBERTa (v3 data),Qwen2.5-7B (few_shot),real,change_type,-0.029010660924850884,0.693
+RoBERTa (v3 data),Qwen2.5-7B (few_shot),real,direction,-0.07680982176811729,0.942
+Qwen2.5-7B (few_shot),LLM silver labeler (llama3.2),real,substantive,0.09796504775418446,0.017
+Qwen2.5-7B (few_shot),LLM silver labeler (llama3.2),real,change_type,0.13570683787865906,0.014
+Qwen2.5-7B (few_shot),LLM silver labeler (llama3.2),real,direction,0.12530090060289417,0.011

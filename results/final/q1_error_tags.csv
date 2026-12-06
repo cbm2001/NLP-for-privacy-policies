@@ -1,0 +1,13 @@
+,correct,overflag,missed,wrong_type,wrong_direction
+Majority,0,62,0,65,0
+Keyword rules,58,11,19,26,13
+TF-IDF + LR (v1 data),30,42,12,28,15
+TF-IDF + LR (v3 data),43,24,23,25,12
+MiniLM + LR (v1 data),44,24,31,17,11
+MiniLM + LR (v3 data),49,19,37,12,10
+RoBERTa (v2 data),40,37,9,22,19
+RoBERTa (v3 data),51,24,16,15,21
+RoBERTa (v3 + silver),36,36,9,35,11
+RoBERTa (v3 + Qwen silver),26,41,5,31,24
+Qwen2.5-7B (few_shot),37,39,2,20,29
+LLM silver labeler (llama3.2),29,46,5,30,17

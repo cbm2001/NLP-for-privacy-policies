@@ -1,0 +1,9 @@
+,C
+tfidf_joint|synth,1
+tfidf_joint|synth+silver,10
+tfidf_2stage|synth,30
+tfidf_2stage|synth+silver,30
+embed_joint|synth,10
+embed_joint|synth+silver,10
+q2_tfidf,30
+q2_embed,30

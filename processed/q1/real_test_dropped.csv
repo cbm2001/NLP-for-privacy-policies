@@ -1,0 +1,21 @@
+pair_id,company,notes
+real-00007,Vinted,drop - not actually added
+real-00013,Vinted,drop - not actually added
+real-00024,Google Analytics,"drop - not actually added: moved from old glossary entry 'customised search results' (see real-00028), with Web & App Activity -> Search services personalisation rename"
+real-00028,AdSense,"drop - removed block mixes glossary entries: 'customised search results' moved to new 'search results' entry with edits (see real-00024); the other 4 entries only exist in the long page-capture variant and were already absent from the 2025-12-10 capture, so likely a capture artifact"
+real-00038,Finnair,"drop - old = contact/rights section; new = most of the restructured notice (sections 1-3+, cut off at Excel's 32,767-char limit). Not the same passage"
+real-00044,Vinted,drop - not actually added
+real-00066,Vinted,drop - not actually added
+real-00067,Hetzner,drop - old and new are different sections
+real-00068,Vinted,drop - not actually added
+real-00080,Vinted,drop - not actually added
+real-00081,Vinted,drop - not actually added
+real-00089,Binance,drop - not actually added
+real-00095,Hetzner,drop - old and new are different sections
+real-00100,Vinted,drop - not actually added
+real-00108,Finnair,"drop - old = 'Customer and partner data' section (cut off at 32,767 chars); new = sections 8-9 (retention, rights). Not the same passage"
+real-00110,Vinted,drop - not actually added
+real-00114,Hetzner,drop - old and new are different sections
+real-00119,Google Analytics,"drop - not actually removed: renamed to glossary entry 'Media (like images, files, audio and video) from your interactions'. 'Hey Google' sentence kept, but 'you can choose whether Google saves an audio recording' was dropped (real change not captured by this pair)"
+real-00128,Hetzner,drop - old and new are different sections
+real-00132,DuckDuckGo,"drop - old = date line plus the whole 'About Us' section; new = date line only (05-11-23 -> June 3, 2026). Not the same passage"

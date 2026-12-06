@@ -1,0 +1,27 @@
+company,sector,doc_type,role
+LINE,Messaging,Privacy Policy,gold_test
+Telegram,Messaging,Privacy Policy,gold_test
+WeChat,Messaging,Privacy Policy,gold_test
+WhatsApp,Messaging,Privacy Policy,gold_test
+Spotify,Music,Privacy Policy,gold_test
+LinkedIn,Professional,Privacy Policy,gold_test
+Bluesky,Social,Privacy Policy,gold_test
+Mastodon,Social,Privacy Policy,gold_test
+Pinterest,Social,Privacy Policy,gold_test
+Snapchat,Social,Privacy Policy,gold_test
+Threads,Social,Privacy Policy,gold_test
+Tumblr,Social,Privacy Policy,gold_test
+X,Social,Privacy Policy,gold_test
+Twitch,Video,Privacy Policy,gold_test
+YouTube,Video,Privacy Policy,gold_test
+BeReal,Social,Privacy Policy,silver_train
+Facebook,Social,Privacy Policy,silver_train
+Instagram,Social,Privacy Policy,silver_train
+Moltbook,Social,Privacy Policy,silver_train
+Parler,Social,Privacy Policy,silver_train
+Quora,Social,Privacy Policy,silver_train
+Reddit,Social,Privacy Policy,silver_train
+TikTok,Social,Privacy Policy,silver_train
+TruthSocial,Social,Privacy Policy,silver_train
+Twitter,Social,Privacy Policy,silver_train
+Upscrolled,Social,Privacy Policy,silver_train

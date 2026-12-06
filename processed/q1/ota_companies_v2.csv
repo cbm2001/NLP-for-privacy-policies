@@ -1,0 +1,70 @@
+company,company_group,sector,doc_type,pairs,old_date,new_date,role
+AdSense,Google,Ads,Privacy Policy,10,2025-11-03,2026-11-30,gold_test
+Binance,Binance,Finance,Privacy Policy,6,2024-11-26,2025-12-19,gold_test
+Bumble,Bumble,Dating,Privacy Policy,12,2025-10-22,2026-10-27,gold_test
+DuckDuckGo,DuckDuckGo,Privacy,Privacy Policy,10,2025-10-30,2026-11-18,gold_test
+Facebook,Facebook,Social,Privacy Policy,11,2025-11-20,2026-11-30,gold_test
+Finnair,Finnair,Travel,Privacy Policy,7,2025-02-25,2026-07-04,gold_test
+Google Analytics,Google,Ads,Privacy Policy,10,2025-11-03,2026-11-30,gold_test
+Hetzner,Hetzner,Cloud,Privacy Policy,8,2025-10-24,2026-10-29,gold_test
+Hugging Face,Hugging Face,Developer,Privacy Policy,1,2024-04-16,2026-03-18,gold_test
+Netflix,Netflix,Video,Privacy Policy,9,2024-09-01,2026-04-11,gold_test
+Spotify,Spotify,Music,Privacy Policy,13,2025-05-12,2026-07-01,gold_test
+Stack Overflow,Stack Overflow,Developer,Privacy Policy,5,2024-07-31,2025-12-19,gold_test
+The Mirror,The Mirror,News,Privacy Policy,2,2024-05-23,2025-09-23,gold_test
+Tinder,Tinder,Dating,Privacy Policy,11,2025-02-26,2026-03-06,gold_test
+Vinted,Vinted,Shopping,Privacy Policy,10,2022-01-24,2023-07-04,gold_test
+WeChat,WeChat,Messaging,Privacy Policy,12,2025-06-10,2026-08-06,gold_test
+WeTransfer,WeTransfer,Cloud,Privacy Policy,10,2025-10-31,2026-10-31,gold_test
+Airbnb,Airbnb,Travel,Privacy Policy,1,2024-05-22,2025-06-03,silver_train
+Alibaba.com,Alibaba.com,Shopping,Privacy Policy,14,2025-05-30,2026-08-20,silver_train
+Allstate,Allstate,Finance,Privacy Policy,15,2024-09-16,2026-08-06,silver_train
+Amazon Web Services,Amazon Web Services,Cloud,Privacy Policy,3,2025-11-04,2026-11-17,silver_train
+Amazon.com,Amazon.com,Shopping,Privacy Policy,6,2025-06-30,2026-08-23,silver_train
+Atlassian,Atlassian,Productivity,Privacy Policy,15,2025-04-15,2026-04-21,silver_train
+BBC,BBC,News,Privacy Policy,1,2025-07-17,2026-08-11,silver_train
+Booking.com,Booking.com,Shopping,Privacy Policy,15,2025-02-08,2026-11-17,silver_train
+CNN International,CNN International,News,Privacy Policy,2,2025-11-06,2026-11-13,silver_train
+Cloudflare,Cloudflare,Developer,Privacy Policy,7,2025-09-23,2026-10-27,silver_train
+Coinbase,Coinbase,Finance,Privacy Policy,15,2024-12-12,2025-12-18,silver_train
+Crunchyroll,Crunchyroll,Video,Privacy Policy,1,2024-06-15,2026-06-16,silver_train
+Daily Mail,Daily Mail,News,Privacy Policy,15,2024-07-09,2025-09-29,silver_train
+Deutsche Bahn,Deutsche Bahn,Travel,Privacy Policy,4,2023-09-05,2024-11-08,silver_train
+Discord,Discord,Messaging,Privacy Policy,15,2025-09-23,2026-11-24,silver_train
+Donkey Republic,Donkey Republic,Travel,Privacy Policy,3,2024-04-11,2025-05-06,silver_train
+Financial Times,Financial Times,News,Privacy Policy,15,2024-09-10,2026-05-20,silver_train
+Firefox,Firefox,Privacy,Privacy Policy,15,2025-09-23,2026-09-25,silver_train
+Forbes,Forbes,News,Privacy Policy,15,2024-07-01,2025-07-10,silver_train
+Fox News,Fox News,News,Privacy Policy,15,2025-09-23,2026-10-24,silver_train
+GitHub,GitHub,Developer,Privacy Policy,8,2025-09-23,2026-10-07,silver_train
+GitLab,GitLab,Developer,Privacy Policy,2,2025-04-04,2026-04-19,silver_train
+Grammarly,Grammarly,Productivity,Privacy Policy,15,2025-11-04,2026-11-18,silver_train
+Ikea,Ikea,Shopping,Privacy Policy,1,2025-09-20,2026-11-30,silver_train
+Instacart,Instacart,Shopping,Privacy Policy,15,2024-01-10,2026-05-07,silver_train
+Instagram,Instagram,Social,Privacy Policy,9,2025-11-26,2026-11-30,silver_train
+Kraken,Kraken,Finance,Privacy Policy,15,2025-03-25,2026-03-25,silver_train
+LinkedIn,LinkedIn,Social,Privacy Policy,8,2024-09-19,2026-02-20,silver_train
+Lyft,Lyft,Travel,Privacy Policy,15,2023-12-13,2026-07-01,silver_train
+MediaFire,MediaFire,Cloud,Privacy Policy,1,2024-07-19,2025-09-23,silver_train
+Mozilla,Mozilla,Privacy,Privacy Policy,4,2024-04-05,2025-11-06,silver_train
+National Geographic,National Geographic,News,Privacy Policy,4,2024-03-01,2025-12-13,silver_train
+NordVPN,NordVPN,Privacy,Privacy Policy,2,2025-11-17,2026-11-20,silver_train
+OKX,OKX,Finance,Privacy Policy,14,2024-06-26,2024-12-31,silver_train
+OkCupid,OkCupid,Dating,Privacy Policy,4,2020-12-08,2021-08-03,silver_train
+Overleaf,Overleaf,Productivity,Privacy Policy,6,2025-12-01,2026-06-11,silver_train
+PayPal,PayPal,Finance,Privacy Policy,12,2025-01-21,2026-06-09,silver_train
+Pinterest,Pinterest,Social,Privacy Policy,15,2025-09-23,2026-11-13,silver_train
+ProtonMail,ProtonMail,Privacy,Privacy Policy,2,2021-09-06,2022-03-11,silver_train
+Reddit,Reddit,Social,Privacy Policy,15,2024-10-04,2026-01-15,silver_train
+Scaleway,Scaleway,Cloud,Privacy Policy,13,2025-03-31,2026-07-30,silver_train
+Snapchat,Snapchat,Social,Privacy Policy,15,2025-09-23,2026-11-26,silver_train
+SurveyMonkey,SurveyMonkey,Productivity,Privacy Policy,15,2024-11-08,2025-12-02,silver_train
+TIME,TIME,News,Privacy Policy,2,2025-07-02,2026-08-08,silver_train
+Telegram,Telegram,Messaging,Privacy Policy,8,2025-07-24,2026-08-22,silver_train
+The Guardian,The Guardian,News,Privacy Policy,15,2025-07-01,2026-07-08,silver_train
+The New York Times,The New York Times,News,Privacy Policy,6,2021-02-17,2022-09-20,silver_train
+The Register,The Register,News,Privacy Policy,14,2023-07-03,2026-03-17,silver_train
+Thunderbird,Thunderbird,Privacy,Privacy Policy,1,2025-05-11,2026-09-17,silver_train
+TikTok,TikTok,Social,Privacy Policy,1,2025-11-12,2026-11-17,silver_train
+Tumblr,Tumblr,Social,Privacy Policy,4,2025-09-23,2026-10-20,silver_train
+Twitch,Twitch,Video,Privacy Policy,15,2024-08-14,2026-08-26,silver_train
