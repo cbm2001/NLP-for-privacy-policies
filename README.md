@@ -1,5 +1,6 @@
 # Reading Between the Terms
 
+<<<<<<< HEAD
 **Privacy policy change detection and summary evaluation**  
 CSE 595 | University of Michigan | Group 26  
 Sneha Venkat | Cheryl Mattam | Jyotsana Singh
@@ -8,6 +9,10 @@ A one-word revision can expand a company's permissions. A long rewrite can prese
 
 - **Q1 — What changed?** Detect substantive revisions, identify the affected practice, and classify whether the revision increases or reduces user protection.
 - **Q2 — What survives a summary?** Classify retention and recipient disclosures as specific, vague or absent, then evaluate unsupported claims, omissions and loss of specificity in summaries.
+=======
+This project studies two questions about privacy policies. **Q1** compares old and new passages to identify substantive changes, their type, and whether they make the policy more or less protective. **Q2** measures how specifically policies describe retention and recipients, then checks whether one-sentence summaries preserve those details.
+
+>>>>>>> d53c5546b3c86374789e915f178d3ecef208298c
 
 We deferred the proposal's third question about cross-document contradictions to concentrate on verified real revisions and two disclosure fields.
 
