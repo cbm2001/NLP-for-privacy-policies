@@ -1,14 +1,15 @@
 """Single source of truth for paths, label sets, and output schemas.
 
 Every notebook imports this module. Change a value here, not in a notebook.
-Paths assume Google Colab with Drive mounted at /content/drive.
+Paths default to this checkout. Set CSE595_BASE_DIR to use another data folder.
 """
 import os
+from pathlib import Path
 
 import pandas as pd
 
 # ---------------------------------------------------------------- paths
-BASE_DIR = "/content/drive/MyDrive/CSE 595 - NLP"
+BASE_DIR = os.environ.get("CSE595_BASE_DIR", str(Path(__file__).resolve().parents[1]))
 OPP_DIR = os.path.join(BASE_DIR, "OPP-115")          # raw, read-only
 PROCESSED_DIR = os.path.join(BASE_DIR, "processed")  # Phase 0 outputs (frozen split)
 Q1_DIR = os.path.join(PROCESSED_DIR, "q1")

@@ -1,0 +1,3 @@
+checker,caught (of 15 human-found losses),precision,recall,agreement on 27 specific clauses
+gemma,0,0.0,0.0,0.15
+rule,8,0.5,0.53,0.48

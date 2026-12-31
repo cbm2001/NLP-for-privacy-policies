@@ -1,0 +1,10 @@
+vs,task,delta,p
+Qwen few-shot,substantive,0.122,0.007
+Qwen few-shot,change_type,-0.006,0.549
+Qwen few-shot,direction,-0.021,0.799
+Keyword rules,substantive,0.0,1.0
+Keyword rules,change_type,0.173,0.0
+Keyword rules,direction,0.01,0.374
+"RoBERTa (v3, seed 42)",substantive,0.081,0.033
+"RoBERTa (v3, seed 42)",change_type,0.023,0.345
+"RoBERTa (v3, seed 42)",direction,0.056,0.132

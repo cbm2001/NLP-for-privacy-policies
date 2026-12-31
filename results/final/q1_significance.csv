@@ -62,3 +62,21 @@ RoBERTa (v3 data),Qwen2.5-7B (few_shot),real,direction,-0.07680982176811729,0.94
 Qwen2.5-7B (few_shot),LLM silver labeler (llama3.2),real,substantive,0.09796504775418446,0.017
 Qwen2.5-7B (few_shot),LLM silver labeler (llama3.2),real,change_type,0.13570683787865906,0.014
 Qwen2.5-7B (few_shot),LLM silver labeler (llama3.2),real,direction,0.12530090060289417,0.011
+Rules + Qwen (combined),Qwen2.5-7B (few_shot),synth,substantive,-0.1484587360014984,1.0
+Rules + Qwen (combined),Qwen2.5-7B (few_shot),synth,change_type,-0.12147628570199909,1.0
+Rules + Qwen (combined),Qwen2.5-7B (few_shot),synth,direction,-0.06630035542598778,0.994
+Rules + Qwen (combined),Qwen2.5-7B (few_shot),real,substantive,0.12179949161751524,0.007
+Rules + Qwen (combined),Qwen2.5-7B (few_shot),real,change_type,-0.005552404829788249,0.549
+Rules + Qwen (combined),Qwen2.5-7B (few_shot),real,direction,-0.020660487476136247,0.799
+Rules + Qwen (combined),Keyword rules,synth,substantive,0.0,1.0
+Rules + Qwen (combined),Keyword rules,synth,change_type,0.1518484156886175,0.0
+Rules + Qwen (combined),Keyword rules,synth,direction,0.06416820002810253,0.067
+Rules + Qwen (combined),Keyword rules,real,substantive,0.0,1.0
+Rules + Qwen (combined),Keyword rules,real,change_type,0.17336696876614416,0.0
+Rules + Qwen (combined),Keyword rules,real,direction,0.010461365374177245,0.374
+Rules + Qwen (combined),RoBERTa (v3 data),synth,substantive,-0.20010485149236834,1.0
+Rules + Qwen (combined),RoBERTa (v3 data),synth,change_type,-0.1397303041601653,1.0
+Rules + Qwen (combined),RoBERTa (v3 data),synth,direction,-0.14460910710761898,1.0
+Rules + Qwen (combined),RoBERTa (v3 data),real,substantive,0.0807541460268375,0.033
+Rules + Qwen (combined),RoBERTa (v3 data),real,change_type,0.023458256095062635,0.345
+Rules + Qwen (combined),RoBERTa (v3 data),real,direction,0.056149334291981046,0.132

@@ -12,6 +12,7 @@
 | RoBERTa (v3 data) | 0.68 | 0.38 | 0.41 | 0.89 | 0.76 | 0.76 |
 | RoBERTa (v3 + silver) | 0.62 | 0.29 | 0.34 | 0.88 | 0.76 | 0.73 |
 | RoBERTa (v3 + Qwen silver) | 0.60 | 0.32 | 0.36 | 0.87 | 0.76 | 0.76 |
+| Rules + Qwen (combined) | 0.76 | 0.47 | 0.42 | 0.70 | 0.62 | 0.63 |
 | Qwen2.5-7B (few_shot) | 0.64 | 0.48 | 0.44 | 0.85 | 0.75 | 0.70 |
 | LLM silver labeler (llama3.2) | 0.54 | 0.34 | 0.32 | n/a | n/a | n/a |
 
@@ -28,6 +29,7 @@ RoBERTa (v2 data)                   40        37       9          22            
 RoBERTa (v3 data)                   51        24      16          15               21
 RoBERTa (v3 + silver)               36        36       9          35               11
 RoBERTa (v3 + Qwen silver)          26        41       5          31               24
+Rules + Qwen (combined)             61        11      19          13               23
 Qwen2.5-7B (few_shot)               37        39       2          20               29
 LLM silver labeler (llama3.2)       29        46       5          30               17
 
@@ -43,3 +45,6 @@ LLM silver labeler (llama3.2)       29        46       5          30            
 - Qwen2.5-7B (few_shot) beats LLM silver labeler (llama3.2) on substantive: +0.10 (p=0.017)
 - Qwen2.5-7B (few_shot) beats LLM silver labeler (llama3.2) on change_type: +0.14 (p=0.014)
 - Qwen2.5-7B (few_shot) beats LLM silver labeler (llama3.2) on direction: +0.13 (p=0.011)
+- Rules + Qwen (combined) beats Qwen2.5-7B (few_shot) on substantive: +0.12 (p=0.007)
+- Rules + Qwen (combined) beats Keyword rules on change_type: +0.17 (p=0.000)
+- Rules + Qwen (combined) beats RoBERTa (v3 data) on substantive: +0.08 (p=0.033)

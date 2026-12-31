@@ -9,5 +9,6 @@ RoBERTa (v2 data),40,37,9,22,19
 RoBERTa (v3 data),51,24,16,15,21
 RoBERTa (v3 + silver),36,36,9,35,11
 RoBERTa (v3 + Qwen silver),26,41,5,31,24
+Rules + Qwen (combined),61,11,19,13,23
 Qwen2.5-7B (few_shot),37,39,2,20,29
 LLM silver labeler (llama3.2),29,46,5,30,17

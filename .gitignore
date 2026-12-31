@@ -1,5 +1,26 @@
-/Claude.pdf
-/data_phase_handoff.pdf
+# Local environments, credentials, generated caches and model weights
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
+*.jsonl
+*.pt
+*.pth
+*.safetensors
+models/
+checkpoints/
+external/
+OPP-115/
+# Working history and duplicate notebooks are preserved locally.
+/archive/
 /generate_q1.py
 /m3b_summary_faithfulness.ipynb
 /phase1a_q1_synthetic.ipynb
+
